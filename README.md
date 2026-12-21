@@ -27,16 +27,11 @@ Tenho como motivação o constante aprendizado e a criação de novos projetos!<
   </tbody>
 </table>
 <br>
-<p>Meu repertório de linguagens:</p>
+<p>Meu repertório de linguagens:</p><br>
+<p>
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=I3u67&layout=compact&theme=dark" alt="Top Langs" />
 </a>
-<p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white">
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 </p>
 <br>
 <p>Meu repertório de Softwares:</p>
