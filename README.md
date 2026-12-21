@@ -46,7 +46,7 @@ Tenho como motivação o constante aprendizado e a criação de novos projetos!<
 </p>
 <br>
 <p>Agradeço por ter chegado até aqui! Essa é a v1 do meu espaço de projetos!<br>
-<a href="https://guns.lol/linkon67">
+<a href="https://guns.lol/linkon67i9">
 <img src="https://img.shields.io/badge/guns.lol-000000?style=for-the-badge&logoColor=white)](https://guns.lol/linkon67">
 </a>
 <a href="https://dsc.gg/linken67">
