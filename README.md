@@ -31,4 +31,11 @@ Tenho como motivação o constante aprendizado e a criação de novos projetos!<
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=I3u67&layout=compact&theme=dark" alt="Top Langs" />
 </a>
-<p>Também JavaScript, C#, e o básico de Java e React Native para aplicativos mobile</p>
+<p>Também JavaScript, C#, e o básico de Java e React Native para aplicativos mobile.
+Tenho conhecimento técnico em Frontend e Backend, tal como SQL e Banco de Dados, também tabelas não-relacionais, como a do Firebase.</p>
+<br>
+<p>Meu repertório de Softwares:</p>
+<img src="https://img.shields.io/badge/Windows-017AD7?style=for-the-badge">
+<img src="https://img.shields.io/badge/Linux-E34F26?style=for-the-badge&logo=linux&logoColor=black">
+
+
