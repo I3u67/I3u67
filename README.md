@@ -1,16 +1,28 @@
-## Hi there 👋
+## ⭐ Bem vindo ao meu espaço de projetos! 
 
-<!--
-**I3u67/I3u67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>Prazer, me chamo Leo, sou técnico em informática e administração.<br>
+Tenho como motivação o constante aprendizado e a criação de novos projetos!</p> 
+<br>
+<p>Aqui você pode ver meus projetos mais recentes:</p>
+<table align="left">
+  <thead>
+    <tr>
+      <th align="left">Nome</th>
+      <th align="center">Acessar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NotisLinkon</td>
+      <td align="center"><a href="https://notislinkon-black.vercel.app">Notas, Listas e Tabelas seguras 🔒</a></td>
+    </tr>
+  </tbody>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+[![iuricode](https://github-readme-stats.vercel.app/api/top-langs/?username=I3u67&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" />
